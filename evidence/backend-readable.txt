@@ -1,0 +1,36 @@
+30/11/2026 9:05:01 SA [INFO] HV000001: Hibernate Validator 9.1.0.Final
+30/11/2026 9:05:01 SA [INFO] Starting UserServiceApplication v0.0.1-SNAPSHOT using Java 17.0.21.1 with PID 1 (/app/app.jar started by root in /app)
+30/11/2026 9:05:01 SA [INFO] No active profile set, falling back to 1 default profile: "default"
+30/11/2026 9:05:01 SA [INFO] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+30/11/2026 9:05:01 SA [INFO] Finished Spring Data repository scanning in 28 ms. Found 5 JPA repository interfaces.
+30/11/2026 9:05:02 SA [INFO] Tomcat initialized with port 8080 (http)
+30/11/2026 9:05:02 SA [INFO] Initializing ProtocolHandler ["http-nio-8080"]
+30/11/2026 9:05:02 SA [INFO] Starting service [Tomcat]
+30/11/2026 9:05:02 SA [INFO] Starting Servlet engine: [Apache Tomcat/11.0.22]
+30/11/2026 9:05:02 SA [INFO] Root WebApplicationContext: initialization completed in 1302 ms
+30/11/2026 9:05:02 SA [INFO] HHH008540: Processing PersistenceUnitInfo [name: default]
+30/11/2026 9:05:02 SA [INFO] HHH000001: Hibernate ORM core version 7.4.1.Final
+30/11/2026 9:05:03 SA [INFO] No LoadTimeWeaver setup: ignoring JPA class transformer
+30/11/2026 9:05:03 SA [INFO] HikariPool-1 - Starting...
+30/11/2026 9:05:03 SA [INFO] HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4c0930c4
+30/11/2026 9:05:03 SA [INFO] HikariPool-1 - Start completed.
+30/11/2026 9:05:03 SA [INFO] HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://db:5432/quickbite_db]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 15.20
+	Default catalog/schema: quickbite_db/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+30/11/2026 9:05:04 SA [INFO] HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+30/11/2026 9:05:04 SA [INFO] Initialized JPA EntityManagerFactory for persistence unit 'default'
+30/11/2026 9:05:04 SA [INFO] Hibernate is in classpath; If applicable, HQL parser will be used.
+30/11/2026 9:05:04 SA [INFO] Global AuthenticationManager configured with UserDetailsService bean with name myUserDetailsService
+30/11/2026 9:05:04 SA [INFO] Exposing 3 endpoints beneath base path '/actuator'
+30/11/2026 9:05:04 SA [INFO] Starting ProtocolHandler ["http-nio-8080"]
+30/11/2026 9:05:04 SA [INFO] Tomcat started on port 8080 (http) with context path '/'
+30/11/2026 9:05:04 SA [INFO] Started UserServiceApplication in 4.051 seconds (process running for 4.451)

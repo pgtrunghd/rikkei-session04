@@ -1,0 +1,11 @@
+ Container quickbite-session04-backend-1 Stopping 
+ Container quickbite-session04-backend-1 Stopped 
+ Container quickbite-session04-backend-1 Removing 
+ Container quickbite-session04-backend-1 Removed 
+ Container quickbite-session04-db-1 Stopping 
+ Container quickbite-session04-db-1 Stopped 
+ Container quickbite-session04-db-1 Removing 
+ Container quickbite-session04-db-1 Removed 
+ Network quickbite_network Removing 
+ Network quickbite_network Removed 
+quickbite_db_data preserved

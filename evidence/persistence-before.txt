@@ -1,0 +1,7 @@
+CREATE TABLE
+INSERT 0 1
+ id |             note             
+----+------------------------------
+  1 | volume survives compose down
+(1 row)
+
